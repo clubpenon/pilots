@@ -1,6 +1,6 @@
 ---
 title: Other rules
-description: Other Club Peñón rules, including the agreement with the Club de Vuelo y Vela de Valle de Bravo.
+description: "Other Club Peñón rules: the agreement with the Club de Vuelo y Vela de Valle de Bravo, and courtesy passes."
 sidebar:
   order: 4
 ---
@@ -28,3 +28,16 @@ To fly commercial tandems at El Peñón beyond what the agreement provides for, 
 2. be accepted as a Club Member at an Ordinary General Assembly;
 3. be authorized by the Club's Technical Committee.
 :::
+
+## Courtesy passes
+
+The Club gives a courtesy Annual Pass (free of charge) to some pilots. Courtesy passes are only for Club Members.
+
+We give courtesy passes to:
+
+- people with disabilities;
+- minors;
+- natives of El Peñón;
+- pilots who render services to the Club.
+
+The Club reserves the right to give courtesy passes for reasons not on this list, and not to give them to pilots who are on it.

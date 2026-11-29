@@ -1,6 +1,6 @@
 ---
 title: Otras reglas
-description: Otras reglas del Club Peñón, incluido el convenio con el Club de Vuelo y Vela de Valle de Bravo.
+description: "Otras reglas del Club Peñón: el convenio con el Club de Vuelo y Vela de Valle de Bravo y las cortesías."
 sidebar:
   order: 4
 ---
@@ -28,3 +28,16 @@ Para hacer tándems comerciales en El Peñón fuera de lo previsto en el conveni
 2. ser aceptado como Asociado del Club en una Asamblea General Ordinaria;
 3. ser autorizado por el Comité Técnico del Club.
 :::
+
+## Cortesías
+
+El Club otorga un pase anual de cortesía (sin costo) a algunos pilotos. Las cortesías son solo para Asociados del Club.
+
+Otorgamos cortesías a:
+
+- personas con discapacidad;
+- menores de edad;
+- nativos de El Peñón;
+- pilotos que prestan servicios al Club.
+
+El Club se reserva el derecho de otorgar cortesías por motivos que no están en esta lista, y de no otorgarlas a pilotos que sí están en ella.

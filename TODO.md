@@ -18,11 +18,11 @@ Current source: the landing zones map on Google My Maps.
   - [X] Committee approval.
 - [X] Add a page explaining the different memberships and their costs, plus the entrance passes and how they work.
 - [X] Explain the agreement with the Club de Vuelo y Vela de Valle de Bravo in more detail.
-- [ ] Other rules: explain the "cortesías" (free Annual Pass) we give to:
-  - [ ] people with disabilities (minusválidos);
-  - [ ] minors (menores de edad);
-  - [ ] natives of El Peñón (nativos del Peñón);
-  - [ ] services rendered to the Club (por servicios rendidos).
+- [X] Other rules: explain the "cortesías" (free Annual Pass) we give to:
+  - people with disabilities (minusválidos);
+  - minors (menores de edad);
+  - natives of El Peñón (nativos del Peñón);
+  - services rendered to the Club (por servicios rendidos).
 
 ## Emergencies: InReach/SPOT contact email
 
@@ -30,7 +30,7 @@ Current source: the landing zones map on Google My Maps.
 - [ ] Configure sos@clubpenon.org to forward automatically to Damian, Pana, me, and other pilots.
 - [ ] Ideally, also alert on WhatsApp when a message arrives.
 - [ ] Rule about landing or leaving the area when Helicopter arrives.
-- [ ] Obligacion de inscribir su frequencia en el pizaron y volar, o con su frecuencia, o con la de emergencia.
+- [X] Obligacion de inscribir su frequencia en el pizaron y volar, o con su frecuencia, o con la de emergencia.
 - [ ] Agregar a responsiva o registro que SAR no es el Club que lo hace, ni es su responsabilidad.
 - [ ] Agegar a responsiva o registro que los rescatista cobran lo que quieren y no es pedo del club
 - [ ] subir precios de meme.
@@ -43,4 +43,4 @@ Current source: the landing zones map on Google My Maps.
 ## Not part of Rules?
 
 - [ ] Page with a list of landings for the helicopter.
-- [ ] mandar correo con las reglas junto con el QR del passe.
+- [ ] con cada compra, mandar correo con las reglas junto con el QR del passe.

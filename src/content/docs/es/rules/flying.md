@@ -13,7 +13,7 @@ Algunas de las reglas que debes seguir dependen del nivel de piloto que aparece 
 
 - Casco
 - Paracaídas de reserva
-- Radio
+- Radio; consulta [Frecuencia de radio](#frecuencia-de-radio)
 
 ## Sentido de giro
 
@@ -25,6 +25,12 @@ Por la seguridad de todos los pilotos en el aire, el Club impone un sentido de g
 ## Horario restringido
 
 Del 1 de noviembre al 1 de junio, entre las 11:00 y las 16:00, aplican algunas restricciones de vuelo; consulta [Niveles de piloto y reglas del Club asociadas](/es/rules/licenses/#niveles-de-piloto-y-reglas-del-club-asociadas).
+
+## Frecuencia de radio
+
+Todos los pilotos deben volar con radio y monitorear la [frecuencia de emergencia](/es/emergencies/protocol/), 145.050 MHz. Si vuelas en otra frecuencia, debes anotarla en el pizarrón del despegue, junto a las reglas del Club.
+
+Así podemos pedir a los pilotos que aterricen o se alejen de la zona cuando se acerca el helicóptero de rescate.
 
 ## Top landing
 

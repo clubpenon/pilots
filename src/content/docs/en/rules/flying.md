@@ -13,7 +13,7 @@ Some of the rules you must follow depend on the pilot rating on your license, so
 
 - Helmet
 - Reserve parachute
-- Radio
+- Radio; see [Radio frequency](#radio-frequency)
 
 ## Turning direction
 
@@ -25,6 +25,12 @@ For the safety of every pilot in the air, the Club imposes a turning direction i
 ## Restricted hours
 
 From November 1st to June 1st, between 11 am and 4 pm, some flight restrictions apply; see [Pilot ratings and associated club rules](/en/rules/licenses/#pilot-ratings-and-associated-club-rules).
+
+## Radio frequency
+
+All pilots must fly with a radio and monitor the [emergency frequency](/en/emergencies/protocol/), 145.050 MHz. If you fly on another frequency, you must write it down on the whiteboard at launch, next to the Club's rules.
+
+This lets us ask pilots to land or leave the area when the rescue helicopter is coming in.
 
 ## Top landing
 
