@@ -27,9 +27,9 @@ const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 			{pilots.map((p) => (
 				<li class="pilot-card">
 					<span class="pilot-name">{p.name}</span>
-					{p.phone && (
-						<a href={tel(p.phone)} class="pilot-contact">
-							{p.phone}
+					{p.website && (
+						<a href={p.website} class="pilot-contact" target="_blank" rel="noopener">
+							{host(p.website)}
 						</a>
 					)}
 					{p.email && (
@@ -37,9 +37,9 @@ const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 							{p.email}
 						</a>
 					)}
-					{p.website && (
-						<a href={p.website} class="pilot-contact" target="_blank" rel="noopener">
-							{host(p.website)}
+					{p.phone && (
+						<a href={tel(p.phone)} class="pilot-contact">
+							{p.phone}
 						</a>
 					)}
 				</li>

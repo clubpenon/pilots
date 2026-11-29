@@ -27,6 +27,34 @@ const airtableResponse = z.object({
 	offset: z.string().optional(),
 });
 
+/** Tolerant normalizers for the optional public fields. Each returns undefined when the value is unusable. */
+const cleanPhone = (raw: string) => {
+	const value = raw.replace(/^tel:/i, '').replace(/\s+/g, ' ').trim();
+	return /\d/.test(value) ? value : undefined;
+};
+
+const cleanEmail = (raw: string) => {
+	const value = raw.replace(/^mailto:/i, '').replace(/[\s<>]/g, '').toLowerCase();
+	return z.email().safeParse(value).success ? value : undefined;
+};
+
+/** Accepts bare domains ("www.Example.com"), protocol-relative URLs and missing "https://"; lowercases scheme and host. */
+const cleanWebsite = (raw: string) => {
+	const value = raw.replace(/[\s<>]/g, '');
+	const withScheme = value.startsWith('//')
+		? `https:${value}`
+		: /^[a-z][a-z\d+.-]*:\/\//i.test(value)
+			? value
+			: `https://${value}`;
+	try {
+		const url = new URL(withScheme);
+		if (!/^https?:$/.test(url.protocol) || !url.hostname.includes('.')) return undefined;
+		return url.href; // URL already lowercases scheme and host
+	} catch {
+		return undefined;
+	}
+};
+
 /** Airtable formula string literal. */
 const str = (value: string) => JSON.stringify(value);
 
@@ -94,26 +122,22 @@ export function airtablePilotsLoader(): Loader {
 						logger.warn(`${list.id}: skipping Public record ${record.id} with no "${FIELDS.name}"`);
 						continue;
 					}
-					/** Drops an invalid optional field with a warning instead of failing the whole build. */
-					const valid = (field: string, value: string | undefined, schema: z.ZodType) => {
-						if (!value || schema.safeParse(value).success) return value;
-						logger.warn(`${list.id}: ignoring invalid "${field}" on record ${record.id}: ${JSON.stringify(value)}`);
+					/** Optional field: empty stays undefined; unusable values are dropped with a warning instead of failing the build. */
+					const optional = (field: string, raw: string, clean: (raw: string) => string | undefined) => {
+						if (!raw) return undefined;
+						const value = clean(raw);
+						if (value) return value;
+						logger.warn(`${list.id}: ignoring invalid "${field}" on record ${record.id}: ${JSON.stringify(raw)}`);
 						return undefined;
 					};
-					const website = text(FIELDS.website);
 					const data = await parseData({
 						id,
 						data: {
 							list: list.id,
-							name: text(FIELDS.name),
-							phone: text(FIELDS.phone) || undefined,
-							email: valid(FIELDS.email, text(FIELDS.email) || undefined, z.email()),
-							// Accept bare domains such as "www.example.com".
-							website: valid(
-								FIELDS.website,
-								website && (/^[a-z][a-z\d+.-]*:\/\//i.test(website) ? website : `https://${website}`),
-								z.url({ protocol: /^https?$/ }),
-							),
+							name: text(FIELDS.name).replace(/\s+/g, ' '),
+							phone: optional(FIELDS.phone, text(FIELDS.phone), cleanPhone),
+							email: optional(FIELDS.email, text(FIELDS.email), cleanEmail),
+							website: optional(FIELDS.website, text(FIELDS.website), cleanWebsite),
 						},
 					});
 					store.set({ id, data });
