@@ -28,19 +28,28 @@ const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 				<li class="pilot-card">
 					<span class="pilot-name">{p.name}</span>
 					{p.website && (
-						<a href={p.website} class="pilot-contact" target="_blank" rel="noopener">
-							{host(p.website)}
-						</a>
+						<div class="pilot-row">
+							<span class="icon" aria-hidden="true">🌐&#xFE0E;</span>
+							<a href={p.website} class="pilot-contact" target="_blank" rel="noopener">
+								{host(p.website)}
+							</a>
+						</div>
 					)}
 					{p.email && (
-						<a href={`mailto:${p.email}`} class="pilot-contact">
-							{p.email}
-						</a>
+						<div class="pilot-row">
+							<span class="icon" aria-hidden="true">✉&#xFE0E;</span>
+							<a href={`mailto:${p.email}`} class="pilot-contact">
+								{p.email}
+							</a>
+						</div>
 					)}
 					{p.phone && (
-						<a href={tel(p.phone)} class="pilot-contact">
-							{p.phone}
-						</a>
+						<div class="pilot-row">
+							<span class="icon" aria-hidden="true">☎&#xFE0E;</span>
+							<a href={tel(p.phone)} class="pilot-contact">
+								{p.phone}
+							</a>
+						</div>
 					)}
 				</li>
 			))}
@@ -70,10 +79,23 @@ const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 		font-weight: 600;
 		color: var(--sl-color-white);
 	}
+	.pilot-row {
+		display: flex;
+		gap: 0.5rem;
+		align-items: baseline;
+		font-size: var(--sl-text-sm);
+	}
 	.pilot-contact {
+		min-width: 0;
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-text-accent);
 		overflow-wrap: anywhere;
+	}
+	.icon {
+		flex: none;
+		color: var(--sl-color-text);
+		width: 1.25em;
+		text-align: center;
 	}
 	.pilot-list-empty {
 		color: var(--sl-color-gray-3);
