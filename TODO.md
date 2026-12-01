@@ -33,7 +33,7 @@ Current source: the landing zones map on Google My Maps.
 - [X] Obligacion de inscribir su frequencia en el pizaron y volar, o con su frecuencia, o con la de emergencia.
 - [ ] Agregar a responsiva o registro que SAR no es el Club que lo hace, ni es su responsabilidad.
 - [ ] Agegar a responsiva o registro que los rescatista cobran lo que quieren y no es pedo del club
-- [ ] subir precios de meme.
+- [X] subir precios de meme.
 
 ## Cleanup (after the above is done)
 
