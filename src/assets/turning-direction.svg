@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-labelledby="t">
+  <title id="t">Even days (2, 4, 6…): circle clockwise, to the right. Odd days (1, 3, 5…): circle counter-clockwise, to the left. Seen from above.</title>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f7fd8"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e2742b"/></marker>
+  </defs>
+  <g fill="none" stroke-width="6" stroke-linecap="round" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700" text-anchor="middle">
+  <path d="M122.5 29.1 A72 72 0 0 1 177.7 124.6" stroke="#2f7fd8" marker-end="url(#ab)"/>
+  <path d="M165.2 146.3 A72 72 0 0 1 54.8 146.3" stroke="#2f7fd8" marker-end="url(#ab)"/>
+  <path d="M42.3 124.6 A72 72 0 0 1 97.5 29.1" stroke="#2f7fd8" marker-end="url(#ab)"/>
+  <text x="110" y="111" fill="#2f7fd8">2, 4, 6</text>
+  <path d="M317.5 29.1 A72 72 0 0 0 262.3 124.6" stroke="#e2742b" marker-end="url(#ao)"/>
+  <path d="M274.8 146.3 A72 72 0 0 0 385.2 146.3" stroke="#e2742b" marker-end="url(#ao)"/>
+  <path d="M397.7 124.6 A72 72 0 0 0 342.5 29.1" stroke="#e2742b" marker-end="url(#ao)"/>
+  <text x="330" y="111" fill="#e2742b">1, 3, 5</text>
+  </g>
+</svg>

@@ -11,12 +11,16 @@ sidebar:
 - Reserve parachute
 - Radio; see [Radio frequency](#radio-frequency)
 
+![Mandatory equipment: helmet, reserve parachute and radio](../../../../assets/mandatory-equipment.svg)
+
 ## Turning direction
 
 For the safety of every pilot in the air, the Club imposes a turning direction in the entire Peñón area, and especially in the house thermal and around launch.
 
 - On **even** days: turn to the right.
 - On **odd** days: turn to the left.
+
+![Turning direction seen from above: on even days (2, 4, 6…) circle clockwise, to the right; on odd days (1, 3, 5…) circle counter-clockwise, to the left](../../../../assets/turning-direction.svg)
 
 ## Restricted hours
 

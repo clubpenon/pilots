@@ -11,12 +11,16 @@ sidebar:
 - Paracaídas de reserva
 - Radio; consulta [Frecuencia de radio](#frecuencia-de-radio)
 
+![Equipo obligatorio: casco, paracaídas de reserva y radio](../../../../assets/mandatory-equipment.svg)
+
 ## Sentido de giro
 
 Por la seguridad de todos los pilotos en el aire, el Club impone un sentido de giro en toda la zona del Peñón, y en especial en la térmica de la casa y alrededor del despegue.
 
 - Los días **pares**: gira a la derecha.
 - Los días **impares**: gira a la izquierda.
+
+![Sentido de giro visto desde arriba: los días pares (2, 4, 6…) se gira en el sentido de las manecillas del reloj, a la derecha; los días impares (1, 3, 5…) en sentido contrario, a la izquierda](../../../../assets/turning-direction.svg)
 
 ## Horario restringido
 
