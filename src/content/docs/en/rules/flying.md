@@ -2,12 +2,8 @@
 title: Flight rules
 description: Mandatory equipment, turning direction, restricted hours, top landing and kiting rules at Club Peñón.
 sidebar:
-  order: 2
+  order: 1
 ---
-
-:::caution
-Some of the rules you must follow depend on the pilot rating on your license, so please make sure you also read the [Licenses and certifications](/en/rules/licenses/) page.
-:::
 
 ## Mandatory equipment
 
@@ -24,7 +20,7 @@ For the safety of every pilot in the air, the Club imposes a turning direction i
 
 ## Restricted hours
 
-From November 1st to June 1st, between 11 am and 4 pm, some flight restrictions apply; see [Pilot ratings and associated club rules](/en/rules/licenses/#pilot-ratings-and-associated-club-rules).
+From November 1st to June 1st, between 11 am and 4 pm, pilots rated IPPI 1 or IPPI 2 are not allowed to fly.
 
 ## Radio frequency
 

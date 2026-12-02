@@ -2,12 +2,8 @@
 title: Reglas de vuelo
 description: Equipo obligatorio, sentido de giro, horario restringido, top landing y kiteo en el Club Peñón.
 sidebar:
-  order: 2
+  order: 1
 ---
-
-:::caution
-Algunas de las reglas que debes seguir dependen del nivel de piloto que aparece en tu licencia, así que asegúrate de leer también la página [Licencias y certificaciones](/es/rules/licenses/).
-:::
 
 ## Equipo obligatorio
 
@@ -24,7 +20,7 @@ Por la seguridad de todos los pilotos en el aire, el Club impone un sentido de g
 
 ## Horario restringido
 
-Del 1 de noviembre al 1 de junio, entre las 11:00 y las 16:00, aplican algunas restricciones de vuelo; consulta [Niveles de piloto y reglas del Club asociadas](/es/rules/licenses/#niveles-de-piloto-y-reglas-del-club-asociadas).
+Del 1 de noviembre al 1 de junio, entre las 11:00 y las 16:00, los pilotos con nivel IPPI 1 o IPPI 2 no pueden volar.
 
 ## Frecuencia de radio
 
