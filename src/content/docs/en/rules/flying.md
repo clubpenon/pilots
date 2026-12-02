@@ -47,6 +47,7 @@ The pilot attempting the top landing bears sole responsibility in case of an acc
 
 The Club allows kiting (ground handling) in the landing zone under the following conditions:
 
+- **A helmet is mandatory.** Pilots must wear a helmet at all times while kiting.
 - **Pilots on approach always have priority.** Pilots who are kiting must watch for anyone on final or on approach at all times, and must bring their wing down and give way immediately.
 - **The landing zone is first and foremost for landing.** Kiting is a secondary activity and must not interfere with flight operations.
 - **Safety is non-negotiable.** Any pilot who, through omission or negligence while kiting, puts others at risk will face disciplinary action.

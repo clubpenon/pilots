@@ -47,6 +47,7 @@ En caso de accidente, la responsabilidad es exclusiva del piloto que intenta el 
 
 El Club autoriza el kiteo en el aterrizaje bajo las siguientes condiciones:
 
+- **El uso de casco es obligatorio.** Los pilotos deberán llevar casco en todo momento mientras kitean.
 - **La prioridad corresponde siempre al piloto en aproximación.** Los pilotos que estén kiteando deberán mantenerse atentos en todo momento a quienes se encuentren en final o en aproximación, y deberán bajar su vela y ceder el paso de inmediato.
 - **El aterrizaje es, ante todo, una pista de aterrizaje.** El kiteo es una actividad secundaria y no debe interferir con las operaciones de vuelo.
 - **La seguridad es innegociable.** Todo piloto que, por omisión o negligencia durante el kiteo, ponga en riesgo la integridad de terceros se expondrá a sanciones disciplinarias.
