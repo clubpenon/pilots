@@ -68,3 +68,16 @@ starlight-lang-select {
 starlight-toc a[aria-current='true'] {
 	background-color: var(--sl-color-accent-low);
 }
+
+/* 4. Glossary terms: links to a definition on the same page (href="#def-…") keep the text colour and get a dotted underline,
+   so they read as "has a definition" rather than "goes to another page". */
+.sl-markdown-content a[href^='#def-'] {
+	color: inherit;
+	text-decoration: underline dotted;
+	text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 0.25em;
+}
+.sl-markdown-content a[href^='#def-']:hover {
+	text-decoration-style: solid;
+}

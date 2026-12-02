@@ -1,12 +1,11 @@
 ---
-title: Licencias y certificaciones
+title: Licencias y niveles
 description: Licencias reconocidas, niveles de piloto y las reglas del Club asociadas a cada nivel en el Club Peñón.
 sidebar:
-  label: Licencias
-  order: 1
+  order: 2
 ---
 
-**Lee esta página con atención:** el nivel de piloto que aparece en tu licencia define las reglas bajo las que debes operar.
+El nivel de piloto que aparece en tu licencia define las reglas bajo las que debes operar. Por lo tanto, es importante que leas esta página con atención.
 
 :::note
 Para referirnos a los niveles de piloto usamos una combinación de los sistemas [IPPI](https://www.fai.org/page/civl-ippi-card) y [APPI](https://flyappi.org/education_system/). Estos niveles sirven como referencia. Se aceptan niveles equivalentes siempre que estén emitidos por una [organización reconocida formalmente por el Club](#organizaciones-aprobadas).
@@ -17,49 +16,36 @@ Para referirnos a los niveles de piloto usamos una combinación de los sistemas 
 - Cuando se indica «APPI Pro Tandem, o equivalente», se aceptan las licencias APPI Pro Tandem, así como cualquier licencia de nivel equivalente emitida por una organización reconocida formalmente por el Club.
 -->
 
-## Niveles de piloto y reglas del Club asociadas
-
-### Pilotos en vuelo monoplaza
-
-:::tip
-- Si tienes nivel IPPI 1 o no tienes licencia de piloto, debes contratar a un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
-- Si tienes nivel IPPI 2 o 3, debes contratar a un [Guía Autorizado](/es/lists/authorized-pilots/#guías) o [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) (con una [excepción](#ippi-3)).
-- Si tienes nivel IPPI 4 o 5, puedes volar por tu cuenta.
-:::
+## Reglas para pilotos monoplaza
 
 #### Sin licencia
 
-- Debes volar bajo la Responsabilidad de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
-- El [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) es responsable de evaluar tu nivel y de asegurarse de que sigas las reglas correspondientes.
+- Debes volar bajo la [responsabilidad](#def-responsibility) de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
+- El Instructor Autorizado es responsable de evaluar tu nivel y de asegurarse de que sigas las reglas correspondientes.
 
 #### IPPI 1
 
-- Debes volar bajo la Responsabilidad de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
+- Debes volar bajo la [responsabilidad](#def-responsibility) de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
 - Debes volar con un listón rojo claramente visible para los demás pilotos.
 - Del 1 de noviembre al 1 de junio: no puedes volar entre las 11:00 y las 16:00.
 
 #### IPPI 2
 
-- Debes volar bajo la Responsabilidad de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) o de un [Guía Autorizado](/es/lists/authorized-pilots/#guías).
+- Debes volar bajo la [responsabilidad](#def-responsibility) de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) o de un [Guía Autorizado](/es/lists/authorized-pilots/#guías).
 - Debes volar con un listón rojo claramente visible para los demás pilotos.
 - Del 1 de noviembre al 1 de junio: no puedes volar entre las 11:00 y las 16:00.
 
 #### IPPI 3
 
 Las reglas son distintas para visitantes y pilotos locales:
-- **Visitante:** Debes volar bajo la Responsabilidad de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) o de un [Guía Autorizado](/es/lists/authorized-pilots/#guías).
-- **Asociado del Club:** Sin restricciones, **pero bajo tu propia responsabilidad**.
+- **Visitante:** Debes volar bajo la [responsabilidad](#def-responsibility) de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores) o de un [Guía Autorizado](/es/lists/authorized-pilots/#guías).
+- **[Asociado del Club](#def-club-member):** Sin restricciones, **pero bajo tu propia responsabilidad**.
 
 #### IPPI 4 o IPPI 5
 
 - Sin restricciones, **pero bajo tu propia responsabilidad**.
 
-### Pilotos en vuelo tándem
-
-:::tip
-- Para volar tándem no comercial, necesitas la certificación de tándem correspondiente (ver abajo).
-- Para volar tándem comercial, debes ser Asociado del Club con tu membresía vigente y estar autorizado formalmente por el Comité Técnico del Club como [Piloto Tándem Autorizado](/es/lists/authorized-pilots/#pilotos-tándem).
-:::
+## Reglas para pilotos tándem
 
 #### Sin licencia
 
@@ -67,7 +53,7 @@ Las reglas son distintas para visitantes y pilotos locales:
 
 #### IPPI 5
 
-- Debes volar bajo la Responsabilidad de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
+- Debes volar bajo la [responsabilidad](#def-responsibility) de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
 - Tus pasajeros deben tener como mínimo una certificación IPPI 2.
 - Tienes prohibido cobrar a los pasajeros.
 
@@ -79,42 +65,38 @@ Las reglas son distintas para visitantes y pilotos locales:
 #### APPI Non-commercial Tandem o IPPI 6
 
 - **Visitante:** Tienes prohibido cobrar a los pasajeros.
-- **[Piloto Tándem Autorizado](/es/lists/authorized-pilots/#pilotos-tándem):** Puedes cobrar a los pasajeros.
+- **[Piloto Tándem Autorizado](#def-authorized):** Puedes cobrar a los pasajeros.
 
 #### APPI Commercial Tandem
 
 - **Visitante:** Tienes prohibido cobrar a los pasajeros.
-- **[Piloto Tándem Autorizado](/es/lists/authorized-pilots/#pilotos-tándem):** Puedes cobrar a los pasajeros.
+- **[Piloto Tándem Autorizado](#def-authorized):** Puedes cobrar a los pasajeros.
 
 #### Licencia de tándem del Club de Vuelo y Vela de Valle de Bravo
 
-Estás sujeto a las mismas reglas que todos los demás pilotos en cuanto a licencias y certificaciones. Las excepciones en tu caso se refieren únicamente al pago del pase de entrada. Consulta la sección dedicada al convenio entre los clubes en la página [Otras reglas](/es/rules/other/#convenio-con-el-club-de-vuelo-y-vela-de-valle-de-bravo).
+Lee el [convenio entre los clubes](/es/rules/other/#convenio-con-el-club-de-vuelo-y-vela-de-valle-de-bravo).
 
-### Pilotos que imparten instrucción
+## Reglas para guías
 
-Solo los [Instructores Autorizados](/es/lists/authorized-pilots/#instructores) pueden impartir instrucción a pilotos que no tienen licencia, o cuya licencia tiene nivel IPPI 1 o equivalente.
+Si eres [Guía Autorizado](#def-authorized), puedes guiar a pilotos que tienen nivel IPPI 2 o IPPI 3.
 
-Para ser Instructor Autorizado, debes:
+Si no eres Guía Autorizado ni Instructor Autorizado, solo puedes guiar a pilotos que tienen permitido volar sin supervisión (es decir, pilotos con nivel IPPI 4+).
 
-- ser Asociado del Club,
-- tener una Membresía de Instructor vigente, y
-- ser autorizado formalmente por el Comité Técnico del Club.
+Los pilotos que no tienen licencia, o cuya licencia tiene nivel IPPI 1 o equivalente, no pueden ser guiados. Deben estar bajo la supervisión de un Instructor Autorizado.
 
-Los [Asistentes Autorizados](/es/lists/authorized-pilots/#asistentes) pueden impartir instrucción bajo la supervisión de un Instructor Autorizado, quien conserva la responsabilidad plena por la seguridad de los alumnos y por la instrucción impartida.
+## Reglas para instructores
 
-### Pilotos que guían a otros pilotos
+Solo los [Instructores Autorizados](#def-authorized) pueden impartir instrucción a pilotos que no tienen licencia, o cuya licencia tiene nivel IPPI 1 o equivalente.
 
-Si no eres [Guía Autorizado](/es/lists/authorized-pilots/#guías) ni Instructor Autorizado, solo puedes guiar a pilotos que tienen permitido volar sin supervisión (es decir, pilotos con nivel IPPI 4+); consulta [Pilotos en vuelo monoplaza](#pilotos-en-vuelo-monoplaza).
+Los Instructores Autorizados pueden volar en tándem con sus alumnos como parte de su instrucción, y no necesitan ser Pilotos Tándem Autorizados para hacerlo.
 
-Si eres [Guía Autorizado](/es/lists/authorized-pilots/#guías), puedes guiar a pilotos con licencia de nivel IPPI 2, IPPI 3 o equivalente.
+Para volar en tándem con cualquier pasajero que no sea su alumno, siguen necesitando la autorización de Piloto Tándem Autorizado.
 
-Los pilotos que no tienen licencia, o cuya licencia tiene nivel IPPI 1 o equivalente, no pueden ser guiados. Deben estar bajo la supervisión de un [Instructor Autorizado](/es/lists/authorized-pilots/#instructores).
+## Reglas para asistentes
 
-### Definiciones
+Los [Asistentes Autorizados](#def-authorized) no pueden asumir la [responsabilidad](#def-responsibility) de un alumno: solo un Instructor Autorizado puede firmar junto con el alumno su carta responsiva.
 
-- **Autorizado:** Piloto autorizado formalmente por el Comité Técnico del Club para operar como Piloto Tándem, Guía, Asistente o Instructor.
-- **Asociado del Club:** Piloto aceptado como Asociado en una Asamblea General del Club.
-- **Responsabilidad:** Los Instructores y Guías asumen la responsabilidad de la seguridad de sus alumnos al firmar junto con ellos su carta responsiva, y deben supervisarlos en todo momento.
+Por lo demás, los asistentes están sujetos a las mismas reglas que los instructores.
 
 ## Organizaciones aprobadas
 
@@ -169,3 +151,9 @@ Si tu licencia fue emitida por una organización que no está en la lista anteri
 
 Para el ala delta, el Club reconoce formalmente la validez de las licencias emitidas por la [AVLM](https://avlm.com.mx/). Los titulares de licencias de ala delta de la AVLM tienen los mismos derechos, privilegios y responsabilidades que los titulares de licencias equivalentes de otros sistemas de certificación reconocidos.
 -->
+
+## Definiciones
+
+- <span id="def-authorized">**Autorizado:**</span> Piloto autorizado formalmente por el Comité Técnico del Club para operar como Piloto Tándem, Guía, Asistente o Instructor. Consulta la lista de [Pilotos Autorizados](/es/lists/authorized-pilots/).
+- <span id="def-club-member">**Asociado del Club:**</span> Piloto aceptado como Asociado en una Asamblea General del Club.
+- <span id="def-responsibility">**Responsabilidad:**</span> Los Instructores y Guías asumen la responsabilidad de la seguridad de sus alumnos al firmar junto con ellos su carta responsiva, y deben supervisarlos en todo momento.
