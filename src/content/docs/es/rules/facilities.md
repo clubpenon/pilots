@@ -5,11 +5,24 @@ sidebar:
   order: 3
 ---
 
+## Zona de armado
+
+**Está prohibido armar y dejar equipos de vuelo en la zona de despegue.**
+
+- La zona de armado de parapente se encuentra del lado izquierdo (al este).
+- La zona de armado de alas delta se encuentra del lado derecho (al oeste).
+
+Si tu zona está llena, y solo en ese caso, puedes armar en la otra.
+
+:::note
+El Club puede reorganizar temporalmente estas zonas durante competencias u otros eventos.
+:::
+
 ## Estacionamiento
 
 El Club dispone de un área de carga y descarga de equipo, pero no de estacionamiento: este se deberá realizar fuera de la propiedad del Club, cerca de los baños.
 
-## Área de carga y descarga
+### Área de carga y descarga
 
 Esta área se encuentra pasando el portón, en la parte alta del camino de acceso.
 Caben pocos vehículos, por lo que pedimos a los pilotos que hagan un uso considerado de ella.
@@ -22,30 +35,21 @@ Caben pocos vehículos, por lo que pedimos a los pilotos que hagan un uso consid
   - [Pilotos Tándem Autorizados](/es/lists/authorized-pilots/#pilotos-tándem) y sus pasajeros.
   - Pilotos de ala delta.
 
-## Zona de armado
-
-**Está prohibido armar y dejar equipos de vuelo en la zona de despegue.**
-
-- La zona de armado de parapente se encuentra del lado izquierdo del acceso al despegue (al este).
-- La zona de armado de alas delta se encuentra del lado derecho (al oeste).
-
-La separación de las zonas de armado de parapente y ala delta es una recomendación, no una regla estricta. Cuando una zona esté llena, los pilotos pueden usar la otra.
-
-Estas zonas pueden cambiar a discreción del Club en caso de competencia u otro evento.
-
 ## Baños
 
 Los baños se encuentran en el área externa de estacionamiento. Queda prohibido orinar en la vegetación o en las áreas verdes cercanas al despegue.
 
-## Sustancias ilícitas y cigarros
-
-Está prohibido el consumo de sustancias ilícitas dentro de las instalaciones del Club.
+## Cigarros
 
 Está prohibido fumar sobre el pasto artificial y cerca de equipos de parapente y ala delta, por el daño que puede causar. Los cigarros electrónicos y vapes no están sujetos a esta restricción.
 
 :::caution
 En temporada de secas, los cigarros pueden provocar incendios forestales.
 :::
+
+## Sustancias ilícitas
+
+Está prohibido el consumo de sustancias ilícitas dentro de las instalaciones del Club.
 
 ## Perros
 
