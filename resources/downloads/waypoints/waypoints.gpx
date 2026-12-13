@@ -97,6 +97,18 @@
   <cmt>A30</cmt>
   <desc>A30</desc>
 </wpt>
+<wpt lat="19.192025000" lon="-100.087872000">
+  <ele>2040.000000</ele>
+  <name>A31</name>
+  <cmt>A31</cmt>
+  <desc>A31</desc>
+</wpt>
+<wpt lat="19.133637000" lon="-100.146198000">
+  <ele>2150.000000</ele>
+  <name>A32</name>
+  <cmt>A32</cmt>
+  <desc>A32</desc>
+</wpt>
 <wpt lat="18.942000000" lon="-100.297500000">
   <ele>1185.000000</ele>
   <name>B01</name>
