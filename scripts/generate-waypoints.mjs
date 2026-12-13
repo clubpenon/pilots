@@ -219,9 +219,15 @@ if (!values.out) {
 	for (const page of PAGES) {
 		if (!existsSync(page)) continue;
 		const before = readFileSync(page, 'utf8');
-		const after = before
-			.replace(/waypoints_\d{4}-\d{2}-\d{2}/g, `waypoints_${date}`)
-			.replace(/((?:Current version|Versión actual): )\d{4}-\d{2}-\d{2}/g, `$1${date}`);
+		// Only the Waypoints section: the other sections (e.g. Airspace) have their own versions.
+		const start = before.indexOf('## Waypoints');
+		if (start === -1) continue;
+		const after =
+			before.slice(0, start) +
+			before
+				.slice(start)
+				.replace(/waypoints_\d{4}-\d{2}-\d{2}/g, `waypoints_${date}`)
+				.replace(/((?:Current version|Versión actual): )\d{4}-\d{2}-\d{2}/g, `$1${date}`);
 		if (after !== before) {
 			writeFileSync(page, after);
 			console.log(`[waypoints] updated ${page.slice(ROOT.length + 1)}`);

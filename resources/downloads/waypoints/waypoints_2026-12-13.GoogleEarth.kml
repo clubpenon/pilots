@@ -2,11 +2,11 @@
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
   <Document>
     <name>GPS device</name>
-    <snippet>Created Sun Dec 13 15:27:48 2026 GMT</snippet>
+    <snippet>Created Sun Dec 13 16:23:21 2026 GMT</snippet>
     <LookAt>
-      <longitude>-100.019750</longitude>
-      <latitude>19.151583</latitude>
-      <range>179227.117676</range>
+      <longitude>-100.101557</longitude>
+      <latitude>18.964972</latitude>
+      <range>250369.118109</range>
     </LookAt>
     <!-- Normal waypoint style -->
     <Style id="waypoint_n">
@@ -146,14 +146,49 @@
         <name>A31</name>
         <styleUrl>#waypoint</styleUrl>
         <Point>
-          <coordinates>-100.087872,19.192025,2040.00</coordinates>
+          <coordinates>-100.391931,19.399953,1698.00</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>A32</name>
         <styleUrl>#waypoint</styleUrl>
         <Point>
+          <coordinates>-100.634975,18.331444,255.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A33</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-99.478717,18.996469,2130.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A34</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.023794,19.254100,2310.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A35</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.087872,19.192025,2040.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A36</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
           <coordinates>-100.146198,19.133637,2150.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A97</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-99.989342,19.348150,2727.00</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -504,6 +539,55 @@
         <styleUrl>#waypoint</styleUrl>
         <Point>
           <coordinates>-100.152000,18.963000,2056.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B91</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.674719,18.738014,360.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B92</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.724397,19.148756,1500.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B93</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.186194,19.314128,2525.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B94</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-99.604292,18.556661,1735.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B95</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.323822,19.383853,2956.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B96</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.430314,18.780978,520.00</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B98</name>
+        <styleUrl>#waypoint</styleUrl>
+        <Point>
+          <coordinates>-100.152114,19.381800,2425.00</coordinates>
         </Point>
       </Placemark>
       <Placemark>
