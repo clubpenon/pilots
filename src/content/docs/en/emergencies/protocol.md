@@ -6,7 +6,9 @@ sidebar:
   order: 1
 ---
 
-For the injured pilot and for anyone who witnesses an emergency. [Download the emergency card (PDF)](/resources/downloads/emergency-cards/emergency-card.en.pdf) and save it to your phone.
+For the injured pilot and for anyone who witnesses an emergency.
+
+[Download the emergency card (PDF)](/resources/downloads/emergency-cards/emergency-card.en.pdf) and save it to your phone.
 
 ## Protocol
 

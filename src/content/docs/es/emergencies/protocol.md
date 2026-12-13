@@ -6,7 +6,9 @@ sidebar:
   order: 1
 ---
 
-Para el piloto lesionado y para cualquier testigo de una emergencia. [Descarga la tarjeta de emergencia (PDF)](/resources/downloads/emergency-cards/emergency-card.es.pdf) y guárdala en tu teléfono.
+Para el piloto lesionado y para cualquier testigo de una emergencia.
+
+[Descarga la tarjeta de emergencia (PDF)](/resources/downloads/emergency-cards/emergency-card.es.pdf) y guárdala en tu teléfono.
 
 ## Protocolo
 
