@@ -6,7 +6,7 @@ sidebar:
   order: 1
 ---
 
-Para el piloto lesionado y para cualquier testigo de una emergencia.
+Para el piloto lesionado y para cualquier testigo de una emergencia. [Descarga la tarjeta de emergencia (PDF)](/resources/downloads/emergency-cards/emergency-card.es.pdf) y guárdala en tu teléfono.
 
 ## Protocolo
 
@@ -31,10 +31,3 @@ Para el piloto lesionado y para cualquier testigo de una emergencia.
 - Otros contactos:
   - Pana (coordinador de búsqueda y rescate): [+52 722 458 0126](tel:+527224580126)
   - Damian (gerente del Club Peñón): [+52 55 3105 6515](tel:+525531056515)
-
-## Enlaces
-
-Descarga el folleto de emergencia y guárdalo en tu teléfono:
-
-- 🇬🇧 [clubpenon.org/sos-en](https://clubpenon.org/sos-en)
-- 🇪🇸 [clubpenon.org/sos-es](https://clubpenon.org/sos-es)

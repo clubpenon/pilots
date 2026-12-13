@@ -1,0 +1,230 @@
+// Regenerates every waypoints format from waypoints.gpx, dated today.
+//
+//   node scripts/generate-waypoints.mjs [--from <file.gpx>] [--date YYYY-MM-DD] [--out <dir>]
+//
+// Input:   resources/downloads/waypoints/waypoints.gpx (or --from). It is the only file edited by hand (Viking,
+//          a text editor…) and it is never published. Per waypoint: name = short code, cmt/desc = long name, ele, lat, lon.
+// Output:  waypoints_<date>.<ext> in the same folder, replacing the previous dated set:
+//            GPSBabel (the installed `gpsbabel`)  → gpx, GoogleEarth.kml, cup
+//            this script (formats GPSBabel cannot write: it dropped CompeGPS in 2021 and never had GpsDump GEO / UTM)
+//                                                  → CompeGPS.wpt, wpt (same content), FS.wpt (GpsDump GEO), utm
+//          The links and the "current version" line in the Downloads pages (EN + ES) are updated too.
+// --out    writes the set to <dir> instead and touches nothing else.
+//
+// The script-written formats reproduce, byte for byte, the files previously published.
+
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { parseArgs } from 'node:util';
+
+const ROOT = resolve(import.meta.dirname, '..');
+const CUP_STYLE = join(ROOT, 'scripts', 'gpsbabel', 'cup.style');
+const WAYPOINTS_DIR = join(ROOT, 'resources', 'downloads', 'waypoints');
+const PAGES = ['en', 'es'].map((lang) => join(ROOT, 'src', 'content', 'docs', lang, 'resources', 'downloads.md'));
+const DATED_FILE = /^waypoints_(\d{4}-\d{2}-\d{2})\.(.+)$/;
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Reading the GPX
+
+const xmlDecode = (text) =>
+	text
+		.replace(/&lt;/g, '<')
+		.replace(/&gt;/g, '>')
+		.replace(/&quot;/g, '"')
+		.replace(/&apos;/g, "'")
+		.replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+		.replace(/&amp;/g, '&');
+function parseGpx(xml) {
+	const waypoints = [];
+	for (const [, attrs, body] of xml.matchAll(/<wpt\s+([^>]*)>([\s\S]*?)<\/wpt>/g)) {
+		const attr = (name) => new RegExp(`\\b${name}="([^"]*)"`).exec(attrs)?.[1];
+		const tag = (name) => {
+			const match = new RegExp(`<${name}>([\\s\\S]*?)</${name}>`).exec(body);
+			return match ? xmlDecode(match[1].trim()) : undefined;
+		};
+		const name = tag('name');
+		const lat = Number(attr('lat'));
+		const lon = Number(attr('lon'));
+		const ele = Number(tag('ele') ?? 0);
+		if (!name || !Number.isFinite(lat) || !Number.isFinite(lon) || !Number.isFinite(ele)) {
+			throw new Error(`Invalid waypoint in the GPX (needs name, lat, lon, ele): ${body.trim().slice(0, 120)}`);
+		}
+		const comment = tag('desc') ?? tag('cmt') ?? name;
+		// The device formats are comma/quote-delimited Latin-1 text: reject what would corrupt them.
+		if (/[,"\r\n]/.test(name) || /["\r\n]/.test(comment)) {
+			throw new Error(`Waypoint "${name}": names cannot contain commas, quotes or line breaks (long names cannot contain quotes).`);
+		}
+		if (/[^\u0000-\u00FF]/.test(name + comment)) {
+			throw new Error(`Waypoint "${name}": only Latin-1 characters are supported (no emoji or non-Western letters).`);
+		}
+		waypoints.push({ name, comment, lat, lon, ele });
+	}
+	if (waypoints.length === 0) throw new Error('The GPX has no waypoints.');
+	const names = waypoints.map((w) => w.name);
+	const duplicate = names.find((n, i) => names.indexOf(n) !== i);
+	if (duplicate) throw new Error(`Duplicate waypoint name in the GPX: ${duplicate}`);
+	return waypoints;
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Coordinate helpers
+
+const hemi = (value, positive, negative) => (value < 0 ? negative : positive);
+const pad = (n, width = 2) => String(n).padStart(width, '0');
+
+/** Splits |degrees| into whole degrees and the rest scaled by `unit` (60 = minutes, 3600 = seconds) rounded to `decimals`. */
+function split(value, unit, decimals) {
+	const factor = 10 ** decimals;
+	const total = Math.round(Math.abs(value) * unit * factor); // in units of 1/factor of the last unit
+	const perDegree = unit * factor;
+	return { degrees: Math.floor(total / perDegree), rest: total % perDegree };
+}
+
+/** "19 02 33.60" style: degrees minutes seconds with 2 decimals (degrees not padded). */
+function dms(value) {
+	const { degrees, rest } = split(value, 3600, 2);
+	const seconds = rest % 6000;
+	const minutes = Math.floor(rest / 6000);
+	return `${degrees} ${pad(minutes)} ${pad(Math.floor(seconds / 100))}.${pad(seconds % 100)}`;
+}
+
+/** WGS84 → UTM (Krüger series, accurate to well under a millimetre), truncated to whole metres like the original files. Ignores the Norway/Svalbard zone exceptions. */
+function utm(lat, lon) {
+	const a = 6378137;
+	const f = 1 / 298.257223563;
+	const k0 = 0.9996;
+	const n = f / (2 - f);
+	const A = (a / (1 + n)) * (1 + n ** 2 / 4 + n ** 4 / 64);
+	const alpha = [
+		n / 2 - (2 / 3) * n ** 2 + (5 / 16) * n ** 3,
+		(13 / 48) * n ** 2 - (3 / 5) * n ** 3,
+		(61 / 240) * n ** 3,
+	];
+	const zone = Math.floor((lon + 180) / 6) + 1;
+	const lambda = ((lon - ((zone - 1) * 6 - 180 + 3)) * Math.PI) / 180;
+	const phi = (lat * Math.PI) / 180;
+	const e = Math.sqrt(f * (2 - f));
+	const t = Math.sinh(Math.atanh(Math.sin(phi)) - e * Math.atanh(e * Math.sin(phi)));
+	const xi = Math.atan2(t, Math.cos(lambda));
+	const eta = Math.atanh(Math.sin(lambda) / Math.sqrt(1 + t * t));
+	let easting = eta;
+	let northing = xi;
+	alpha.forEach((coefficient, index) => {
+		const j = index + 1;
+		easting += coefficient * Math.cos(2 * j * xi) * Math.sinh(2 * j * eta);
+		northing += coefficient * Math.sin(2 * j * xi) * Math.cosh(2 * j * eta);
+	});
+	const band = 'CDEFGHJKLMNPQRSTUVWX'[Math.min(19, Math.max(0, Math.floor((lat + 80) / 8)))];
+	return {
+		zone: `${zone}${band}`,
+		easting: Math.floor(500000 + k0 * A * easting),
+		northing: Math.floor(k0 * A * northing + (lat < 0 ? 10000000 : 0)),
+	};
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Writers: each returns the file content (string, or Buffer when not UTF-8)
+
+/** CompeGPS .wpt: ISO-8859-1, "º" (0xBA) after the coordinates, dummy date. */
+function writeCompeGps(waypoints) {
+	const lines = waypoints.map(
+		(w) =>
+			`W  ${w.name} A ${Math.abs(w.lat).toFixed(10)}º${hemi(w.lat, 'N', 'S')} ${Math.abs(w.lon).toFixed(10)}º${hemi(w.lon, 'E', 'W')} 27-MAR-62 00:00:00 ${w.ele.toFixed(6)} ${w.comment}`,
+	);
+	return Buffer.from(['G  WGS 84', 'U  1', ...lines].join('\n') + '\n', 'latin1');
+}
+
+function writeFs(waypoints) {
+	const lines = waypoints.map((w) => {
+		const lat = `${hemi(w.lat, 'N', 'S')} ${dms(w.lat)}`;
+		const lon = `${hemi(w.lon, 'E', 'W')} ${dms(w.lon)}`;
+		return `${w.name.padEnd(10)}${lat}    ${lon.padEnd(14)}   ${String(Math.round(w.ele)).padEnd(4)}  ${w.comment}`;
+	});
+	return ['$FormatGEO', ...lines].join('\n');
+}
+
+function writeUtm(waypoints) {
+	const lines = waypoints.map((w) => {
+		const { zone, easting, northing } = utm(w.lat, w.lon);
+		return `${w.name.padEnd(10)}${zone.padEnd(6)}${pad(easting, 7)}   ${pad(northing, 7)}   ${String(Math.round(w.ele)).padEnd(4)}  ${w.comment}`;
+	});
+	return ['$FormatUTM', ...lines].join('\n');
+}
+
+/** Formats written by this script: extension → content. The plain .wpt has the same content as .CompeGPS.wpt. */
+function scriptFormats(waypoints) {
+	const compeGps = writeCompeGps(waypoints);
+	return {
+		'CompeGPS.wpt': compeGps,
+		wpt: compeGps,
+		'FS.wpt': writeFs(waypoints),
+		utm: writeUtm(waypoints),
+	};
+}
+
+/** Formats written by GPSBabel, as `-o` arguments: extension → output format. */
+const GPSBABEL_FORMATS = {
+	gpx: 'gpx',
+	'GoogleEarth.kml': 'kml',
+	cup: `xcsv,style=${CUP_STYLE}`,
+};
+
+function runGpsbabel(source, outputFormat, target) {
+	const result = spawnSync('gpsbabel', ['-i', 'gpx', '-f', source, '-o', outputFormat, '-F', target], { encoding: 'utf8' });
+	if (result.error) {
+		const hint = result.error.code === 'ENOENT' ? ' (is gpsbabel installed?)' : '';
+		throw new Error(`gpsbabel failed to start${hint}: ${result.error.message}`);
+	}
+	if (result.status !== 0) throw new Error(`gpsbabel -o ${outputFormat} exited with ${result.status}:\n${result.stderr || result.stdout}`);
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Main
+
+const { values } = parseArgs({
+	options: {
+		from: { type: 'string' },
+		date: { type: 'string' },
+		out: { type: 'string' },
+	},
+});
+
+const today = new Date();
+const date = values.date ?? `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`--date must be YYYY-MM-DD, got "${date}"`);
+
+const existing = readdirSync(WAYPOINTS_DIR).filter((name) => DATED_FILE.test(name));
+const source = values.from ? resolve(values.from) : join(WAYPOINTS_DIR, 'waypoints.gpx');
+if (!existsSync(source)) throw new Error(`Source GPX not found: ${source}`);
+
+const waypoints = parseGpx(readFileSync(source, 'utf8'));
+const scriptFiles = Object.entries(scriptFormats(waypoints)).map(([extension, content]) => [`waypoints_${date}.${extension}`, content]);
+const gpsbabelFiles = Object.keys(GPSBABEL_FORMATS).map((extension) => `waypoints_${date}.${extension}`);
+const fresh = new Set([...scriptFiles.map(([name]) => name), ...gpsbabelFiles]);
+
+const outDir = values.out ? resolve(values.out) : WAYPOINTS_DIR;
+mkdirSync(outDir, { recursive: true });
+for (const [extension, outputFormat] of Object.entries(GPSBABEL_FORMATS)) {
+	runGpsbabel(source, outputFormat, join(outDir, `waypoints_${date}.${extension}`));
+}
+for (const [name, content] of scriptFiles) writeFileSync(join(outDir, name), content);
+console.log(`[waypoints] ${waypoints.length} waypoints → ${fresh.size} files in ${outDir.startsWith(ROOT) ? outDir.slice(ROOT.length + 1) : outDir}`);
+
+if (!values.out) {
+	// Drop the previous set (whatever its date) now that the new one is written.
+	for (const name of existing) if (!fresh.has(name)) rmSync(join(WAYPOINTS_DIR, name));
+
+	// Point the Downloads pages at the new set.
+	for (const page of PAGES) {
+		if (!existsSync(page)) continue;
+		const before = readFileSync(page, 'utf8');
+		const after = before
+			.replace(/waypoints_\d{4}-\d{2}-\d{2}/g, `waypoints_${date}`)
+			.replace(/((?:Current version|Versión actual): )\d{4}-\d{2}-\d{2}/g, `$1${date}`);
+		if (after !== before) {
+			writeFileSync(page, after);
+			console.log(`[waypoints] updated ${page.slice(ROOT.length + 1)}`);
+		}
+	}
+}

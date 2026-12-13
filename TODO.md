@@ -42,5 +42,14 @@ Current source: the landing zones map on Google My Maps.
 
 ## Not part of Rules?
 
+- [ ] Site info: joke tip, El Peñón is also called *El Peñón del Diablo*, so don't get too close (write EN/ES variants).
 - [ ] Page with a list of landings for the helicopter.
 - [ ] con cada compra, mandar correo con las reglas junto con el QR del passe.
+
+
+check if across the entire documentation:
+- The tone, the writting style, is the same everywhere. we need to be consistent.
+  we've been talking to the pilot directly a lot ("you").
+- the spelling of words must be consitent (e.g. don't mix licence and license)
+
+- [ ] move WEBSITE-IDEAS to where it belongs (new website planning).

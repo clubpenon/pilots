@@ -94,7 +94,7 @@ Para volar en tándem con cualquier pasajero que no sea su alumno, siguen necesi
 
 ## Reglas para asistentes
 
-Los [Asistentes Autorizados](#def-authorized) no pueden asumir la [responsabilidad](#def-responsibility) de un alumno: solo un Instructor Autorizado puede firmar junto con el alumno su carta responsiva.
+Los [Asistentes Autorizados](#def-authorized) no pueden asumir la [responsabilidad](#def-responsibility) de un alumno: solo un Instructor Autorizado puede firmar junto con el alumno su [carta responsiva](/es/resources/downloads/#carta-responsiva-y-registro).
 
 Por lo demás, los asistentes están sujetos a las mismas reglas que los instructores.
 
@@ -156,4 +156,4 @@ Para el ala delta, el Club reconoce formalmente la validez de las licencias emit
 
 - <span id="def-authorized">**Autorizado:**</span> Piloto autorizado formalmente por el Comité Técnico del Club para operar como Piloto Tándem, Guía, Asistente o Instructor. Consulta la lista de [Pilotos Autorizados](/es/lists/authorized-pilots/).
 - <span id="def-club-member">**Asociado del Club:**</span> Piloto aceptado como Asociado en una Asamblea General del Club.
-- <span id="def-responsibility">**Responsabilidad:**</span> Los Instructores y Guías asumen la responsabilidad de la seguridad de sus alumnos al firmar junto con ellos su carta responsiva, y deben supervisarlos en todo momento.
+- <span id="def-responsibility">**Responsabilidad:**</span> Los Instructores y Guías asumen la responsabilidad de la seguridad de sus alumnos al firmar junto con ellos su [carta responsiva](/es/resources/downloads/#carta-responsiva-y-registro), y deben supervisarlos en todo momento.

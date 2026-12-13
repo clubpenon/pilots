@@ -6,7 +6,7 @@ sidebar:
   order: 1
 ---
 
-For the injured pilot and for anyone who witnesses an emergency.
+For the injured pilot and for anyone who witnesses an emergency. [Download the emergency card (PDF)](/resources/downloads/emergency-cards/emergency-card.en.pdf) and save it to your phone.
 
 ## Protocol
 
@@ -31,10 +31,3 @@ For the injured pilot and for anyone who witnesses an emergency.
 - Other contacts:
   - Pana (SAR coordinator): [+52 722 458 0126](tel:+527224580126)
   - Damian (Club Peñón manager): [+52 55 3105 6515](tel:+525531056515)
-
-## Links
-
-Download the emergency flyer and save it to your phone:
-
-- 🇬🇧 [clubpenon.org/sos-en](https://clubpenon.org/sos-en)
-- 🇪🇸 [clubpenon.org/sos-es](https://clubpenon.org/sos-es)

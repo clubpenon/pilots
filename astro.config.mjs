@@ -49,6 +49,11 @@ export default defineConfig({
 					translations: { es: 'Información del sitio' },
 					items: [{ autogenerate: { directory: 'site-info' } }],
 				},
+				{
+					label: 'Resources',
+					translations: { es: 'Recursos' },
+					items: [{ autogenerate: { directory: 'resources' } }],
+				},
 			],
 		}),
 	],

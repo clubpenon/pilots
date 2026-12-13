@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # VS Code workspace files
 *.code-workspace
+
+# generated from resources/downloads/**/*.docx by scripts/build-downloads.mjs
+public/resources/downloads/

@@ -94,7 +94,7 @@ To fly tandem with any passenger who is not their student, they still need the A
 
 ## Rules for assistants
 
-[Authorized Assistants](#def-authorized) cannot assume [responsibility](#def-responsibility) for a student: only an Authorized Instructor can co-sign a student's Release of Liability form.
+[Authorized Assistants](#def-authorized) cannot assume [responsibility](#def-responsibility) for a student: only an Authorized Instructor can co-sign a student's [Release of Liability form](/en/resources/downloads/#waiver-and-registration).
 
 Assistants are otherwise subject to the same rules as instructors.
 
@@ -156,4 +156,4 @@ For the sport of hang gliding, the Club formally recognizes the validity of lice
 
 - <span id="def-authorized">**Authorized:**</span> A pilot who has been formally authorized by the Club's Technical Committee to operate as a Tandem Pilot, Guide, Assistant, or Instructor. See the list of [Authorized Pilots](/en/lists/authorized-pilots/).
 - <span id="def-club-member">**Club Member:**</span> A pilot accepted as an Associate during a General Assembly of the Club.
-- <span id="def-responsibility">**Responsibility:**</span> Instructors and Guides assume responsibility for their students' safety by co-signing their Release of Liability form, and are expected to supervise them at all times.
+- <span id="def-responsibility">**Responsibility:**</span> Instructors and Guides assume responsibility for their students' safety by co-signing their [Release of Liability form](/en/resources/downloads/#waiver-and-registration), and are expected to supervise them at all times.

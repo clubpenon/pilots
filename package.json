@@ -4,11 +4,14 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
+    "predev": "node scripts/build-downloads.mjs",
     "dev": "astro dev",
     "start": "astro dev",
+    "prebuild": "node scripts/build-downloads.mjs --strict",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "waypoints": "node scripts/generate-waypoints.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.9",
