@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx
+  version="1.0"
+  creator="GPSBabel - http://www.gpsbabel.org"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.topografix.com/GPX/1/0"
+  xsi:schemaLocation="http://www.topografix.com/GPX/1/0 http://www.topografix.com/GPX/1/0/gpx.xsd">
+<time>2025-01-12T20:14:38Z</time>
+<bounds minlat="18.704666667" minlon="-100.473500000" maxlat="19.598500000" maxlon="-99.566000000"/>
+<wpt lat="19.042666667" lon="-100.104500000">
+  <ele>1781.000000</ele>
+  <name>A01</name>
+  <cmt>A01</cmt>
+  <desc>A01</desc>
+</wpt>
+<wpt lat="19.087833333" lon="-100.073333333">
+  <ele>2197.000000</ele>
+  <name>A02</name>
+  <cmt>A02</cmt>
+  <desc>A02</desc>
+</wpt>
+<wpt lat="19.254166667" lon="-100.023666667">
+  <ele>2311.000000</ele>
+  <name>A03</name>
+  <cmt>A03</cmt>
+  <desc>A03</desc>
+</wpt>
+<wpt lat="19.443000000" lon="-99.982333333">
+  <ele>2574.000000</ele>
+  <name>A04</name>
+  <cmt>A04</cmt>
+  <desc>A04</desc>
+</wpt>
+<wpt lat="18.866000000" lon="-99.738833333">
+  <ele>1933.000000</ele>
+  <name>A06</name>
+  <cmt>A06</cmt>
+  <desc>A06</desc>
+</wpt>
+<wpt lat="19.320166667" lon="-100.279500000">
+  <ele>2164.000000</ele>
+  <name>A07</name>
+  <cmt>A07</cmt>
+  <desc>A07</desc>
+</wpt>
+<wpt lat="19.153500000" lon="-99.905333333">
+  <ele>2610.000000</ele>
+  <name>A10</name>
+  <cmt>A10</cmt>
+  <desc>A10</desc>
+</wpt>
+<wpt lat="19.167000000" lon="-99.880666667">
+  <ele>2802.000000</ele>
+  <name>A11</name>
+  <cmt>A11</cmt>
+  <desc>A11</desc>
+</wpt>
+<wpt lat="19.117166667" lon="-99.887166667">
+  <ele>2955.000000</ele>
+  <name>A12</name>
+  <cmt>A12</cmt>
+  <desc>A12</desc>
+</wpt>
+<wpt lat="19.024000000" lon="-99.909666667">
+  <ele>2897.000000</ele>
+  <name>A13</name>
+  <cmt>A13</cmt>
+  <desc>A13</desc>
+</wpt>
+<wpt lat="19.106666667" lon="-99.841666667">
+  <ele>3316.000000</ele>
+  <name>A15</name>
+  <cmt>A15</cmt>
+  <desc>A15</desc>
+</wpt>
+<wpt lat="19.158833333" lon="-99.798500000">
+  <ele>3562.000000</ele>
+  <name>A16</name>
+  <cmt>A16</cmt>
+  <desc>A16</desc>
+</wpt>
+<wpt lat="19.183500000" lon="-100.127833333">
+  <ele>1800.000000</ele>
+  <name>A20</name>
+  <cmt>A20</cmt>
+  <desc>A20</desc>
+</wpt>
+<wpt lat="19.222333333" lon="-100.136666667">
+  <ele>1792.000000</ele>
+  <name>A21</name>
+  <cmt>A21</cmt>
+  <desc>A21</desc>
+</wpt>
+<wpt lat="19.140833333" lon="-100.039833333">
+  <ele>2260.000000</ele>
+  <name>A30</name>
+  <cmt>A30</cmt>
+  <desc>A30</desc>
+</wpt>
+<wpt lat="18.942000000" lon="-100.297500000">
+  <ele>1185.000000</ele>
+  <name>B01</name>
+  <cmt>B01</cmt>
+  <desc>B01</desc>
+</wpt>
+<wpt lat="19.053666667" lon="-100.268500000">
+  <ele>1234.000000</ele>
+  <name>B02</name>
+  <cmt>B02</cmt>
+  <desc>B02</desc>
+</wpt>
+<wpt lat="19.128333333" lon="-100.249000000">
+  <ele>2464.000000</ele>
+  <name>B03</name>
+  <cmt>B03</cmt>
+  <desc>B03</desc>
+</wpt>
+<wpt lat="19.033833333" lon="-100.144166667">
+  <ele>1936.000000</ele>
+  <name>B04</name>
+  <cmt>B04</cmt>
+  <desc>B04</desc>
+</wpt>
+<wpt lat="19.121333333" lon="-100.146333333">
+  <ele>2614.000000</ele>
+  <name>B05</name>
+  <cmt>B05</cmt>
+  <desc>B05</desc>
+</wpt>
+<wpt lat="19.115000000" lon="-100.096000000">
+  <ele>2684.000000</ele>
+  <name>B06</name>
+  <cmt>B06</cmt>
+  <desc>B06</desc>
+</wpt>
+<wpt lat="19.118500000" lon="-99.974500000">
+  <ele>2704.000000</ele>
+  <name>B07</name>
+  <cmt>B07</cmt>
+  <desc>B07</desc>
+</wpt>
+<wpt lat="19.186833333" lon="-100.004000000">
+  <ele>3044.000000</ele>
+  <name>B08</name>
+  <cmt>B08</cmt>
+  <desc>B08</desc>
+</wpt>
+<wpt lat="19.186666667" lon="-99.955666667">
+  <ele>3343.000000</ele>
+  <name>B09</name>
+  <cmt>B09</cmt>
+  <desc>B09</desc>
+</wpt>
+<wpt lat="19.201500000" lon="-99.913000000">
+  <ele>3381.000000</ele>
+  <name>B10</name>
+  <cmt>B10</cmt>
+  <desc>B10</desc>
+</wpt>
+<wpt lat="19.242500000" lon="-100.071000000">
+  <ele>2478.000000</ele>
+  <name>B11</name>
+  <cmt>B11</cmt>
+  <desc>B11</desc>
+</wpt>
+<wpt lat="19.250833333" lon="-99.878500000">
+  <ele>3733.000000</ele>
+  <name>B12</name>
+  <cmt>B12</cmt>
+  <desc>B12</desc>
+</wpt>
+<wpt lat="19.275833333" lon="-99.965333333">
+  <ele>3231.000000</ele>
+  <name>B13</name>
+  <cmt>B13</cmt>
+  <desc>B13</desc>
+</wpt>
+<wpt lat="19.348333333" lon="-99.984500000">
+  <ele>2738.000000</ele>
+  <name>B14</name>
+  <cmt>B14</cmt>
+  <desc>B14</desc>
+</wpt>
+<wpt lat="19.394000000" lon="-100.066000000">
+  <ele>2568.000000</ele>
+  <name>B15</name>
+  <cmt>B15</cmt>
+  <desc>B15</desc>
+</wpt>
+<wpt lat="19.450833333" lon="-100.168166667">
+  <ele>2942.000000</ele>
+  <name>B16</name>
+  <cmt>B16</cmt>
+  <desc>B16</desc>
+</wpt>
+<wpt lat="19.359666667" lon="-100.174000000">
+  <ele>2466.000000</ele>
+  <name>B17</name>
+  <cmt>B17</cmt>
+  <desc>B17</desc>
+</wpt>
+<wpt lat="19.304333333" lon="-100.204000000">
+  <ele>2150.000000</ele>
+  <name>B18</name>
+  <cmt>B18</cmt>
+  <desc>B18</desc>
+</wpt>
+<wpt lat="18.954000000" lon="-100.087500000">
+  <ele>1929.000000</ele>
+  <name>B19</name>
+  <cmt>B19</cmt>
+  <desc>B19</desc>
+</wpt>
+<wpt lat="19.108666667" lon="-99.755833333">
+  <ele>4320.000000</ele>
+  <name>B20</name>
+  <cmt>B20</cmt>
+  <desc>B20</desc>
+</wpt>
+<wpt lat="18.843333333" lon="-100.195500000">
+  <ele>1898.000000</ele>
+  <name>B21</name>
+  <cmt>B21</cmt>
+  <desc>B21</desc>
+</wpt>
+<wpt lat="19.221166667" lon="-99.796500000">
+  <ele>3083.000000</ele>
+  <name>B22</name>
+  <cmt>B22</cmt>
+  <desc>B22</desc>
+</wpt>
+<wpt lat="19.098833333" lon="-100.112166667">
+  <ele>2643.000000</ele>
+  <name>B23</name>
+  <cmt>B23</cmt>
+  <desc>B23</desc>
+</wpt>
+<wpt lat="19.169000000" lon="-100.088000000">
+  <ele>2400.000000</ele>
+  <name>B25</name>
+  <cmt>B25</cmt>
+  <desc>B25</desc>
+</wpt>
+<wpt lat="19.196833333" lon="-100.183000000">
+  <ele>2105.000000</ele>
+  <name>B27</name>
+  <cmt>B27</cmt>
+  <desc>B27</desc>
+</wpt>
+<wpt lat="19.026833333" lon="-100.178166667">
+  <ele>1906.000000</ele>
+  <name>B28</name>
+  <cmt>B28</cmt>
+  <desc>B28</desc>
+</wpt>
+<wpt lat="19.306000000" lon="-100.143666667">
+  <ele>2230.000000</ele>
+  <name>B29</name>
+  <cmt>B29</cmt>
+  <desc>B29</desc>
+</wpt>
+<wpt lat="19.124666667" lon="-100.113833333">
+  <ele>2527.000000</ele>
+  <name>B30</name>
+  <cmt>B30</cmt>
+  <desc>B30</desc>
+</wpt>
+<wpt lat="19.047000000" lon="-100.154000000">
+  <ele>2418.000000</ele>
+  <name>B31</name>
+  <cmt>B31</cmt>
+  <desc>B31</desc>
+</wpt>
+<wpt lat="19.136000000" lon="-100.146000000">
+  <ele>2150.000000</ele>
+  <name>B33</name>
+  <cmt>B33</cmt>
+  <desc>B33</desc>
+</wpt>
+<wpt lat="19.120166667" lon="-100.081000000">
+  <ele>2377.000000</ele>
+  <name>B35</name>
+  <cmt>B35</cmt>
+  <desc>B35</desc>
+</wpt>
+<wpt lat="19.126000000" lon="-100.205500000">
+  <ele>2379.000000</ele>
+  <name>B36</name>
+  <cmt>B36</cmt>
+  <desc>B36</desc>
+</wpt>
+<wpt lat="19.033166667" lon="-100.241666667">
+  <ele>1550.000000</ele>
+  <name>B38</name>
+  <cmt>B38</cmt>
+  <desc>B38</desc>
+</wpt>
+<wpt lat="18.947833333" lon="-100.042000000">
+  <ele>2179.000000</ele>
+  <name>B39</name>
+  <cmt>B39</cmt>
+  <desc>B39</desc>
+</wpt>
+<wpt lat="19.089333333" lon="-100.167500000">
+  <ele>2523.000000</ele>
+  <name>B40</name>
+  <cmt>B40</cmt>
+  <desc>B40</desc>
+</wpt>
+<wpt lat="19.202333333" lon="-100.143666667">
+  <ele>1889.000000</ele>
+  <name>B42</name>
+  <cmt>B42</cmt>
+  <desc>B42</desc>
+</wpt>
+<wpt lat="19.060666667" lon="-100.111333333">
+  <ele>2379.000000</ele>
+  <name>B45</name>
+  <cmt>B45</cmt>
+  <desc>B45</desc>
+</wpt>
+<wpt lat="19.102166667" lon="-100.077500000">
+  <ele>2594.000000</ele>
+  <name>B46</name>
+  <cmt>B46</cmt>
+  <desc>B46</desc>
+</wpt>
+<wpt lat="19.219666667" lon="-100.157166667">
+  <ele>1830.000000</ele>
+  <name>B47</name>
+  <cmt>B47</cmt>
+  <desc>B47</desc>
+</wpt>
+<wpt lat="19.163166667" lon="-99.999333333">
+  <ele>2539.000000</ele>
+  <name>B48</name>
+  <cmt>B48</cmt>
+  <desc>B48</desc>
+</wpt>
+<wpt lat="19.022333333" lon="-100.008000000">
+  <ele>2145.000000</ele>
+  <name>B49</name>
+  <cmt>B49</cmt>
+  <desc>B49</desc>
+</wpt>
+<wpt lat="18.929833333" lon="-99.941666667">
+  <ele>2419.000000</ele>
+  <name>B50</name>
+  <cmt>B50</cmt>
+  <desc>B50</desc>
+</wpt>
+<wpt lat="18.988166667" lon="-99.891166667">
+  <ele>2898.000000</ele>
+  <name>B52</name>
+  <cmt>B52</cmt>
+  <desc>B52</desc>
+</wpt>
+<wpt lat="19.050166667" lon="-100.271833333">
+  <ele>1214.000000</ele>
+  <name>B60</name>
+  <cmt>B60</cmt>
+  <desc>B60</desc>
+</wpt>
+<wpt lat="18.946833333" lon="-100.328166667">
+  <ele>1400.000000</ele>
+  <name>B61</name>
+  <cmt>B61</cmt>
+  <desc>B61</desc>
+</wpt>
+<wpt lat="19.094333333" lon="-100.264833333">
+  <ele>1814.000000</ele>
+  <name>B62</name>
+  <cmt>B62</cmt>
+  <desc>B62</desc>
+</wpt>
+<wpt lat="19.262166667" lon="-100.267833333">
+  <ele>1670.000000</ele>
+  <name>B63</name>
+  <cmt>B63</cmt>
+  <desc>B63</desc>
+</wpt>
+<wpt lat="19.314000000" lon="-100.186333333">
+  <ele>2524.000000</ele>
+  <name>B64</name>
+  <cmt>B64</cmt>
+  <desc>B64</desc>
+</wpt>
+<wpt lat="19.074333333" lon="-100.200666667">
+  <ele>2080.000000</ele>
+  <name>B70</name>
+  <cmt>B70</cmt>
+  <desc>B70</desc>
+</wpt>
+<wpt lat="18.963000000" lon="-100.152000000">
+  <ele>2056.000000</ele>
+  <name>B90</name>
+  <cmt>B90</cmt>
+  <desc>B90</desc>
+</wpt>
+<wpt lat="19.061666667" lon="-100.090333333">
+  <ele>2349.000000</ele>
+  <name>D01</name>
+  <cmt>D01</cmt>
+  <desc>D01</desc>
+</wpt>
+<wpt lat="19.184666667" lon="-100.113666667">
+  <ele>2225.000000</ele>
+  <name>D02</name>
+  <cmt>D02</cmt>
+  <desc>D02</desc>
+</wpt>
+<wpt lat="18.881333333" lon="-100.293666667">
+  <ele>1884.000000</ele>
+  <name>D03</name>
+  <cmt>D03</cmt>
+  <desc>D03</desc>
+</wpt>
+<wpt lat="19.472333333" lon="-99.727666667">
+  <ele>2565.000000</ele>
+  <name>E01</name>
+  <cmt>Ext1</cmt>
+  <desc>Ext1</desc>
+</wpt>
+<wpt lat="19.569333333" lon="-99.913833333">
+  <ele>2999.000000</ele>
+  <name>E02</name>
+  <cmt>Ext2</cmt>
+  <desc>Ext2</desc>
+</wpt>
+<wpt lat="19.598500000" lon="-100.125333333">
+  <ele>2695.000000</ele>
+  <name>E03</name>
+  <cmt>Ext3</cmt>
+  <desc>Ext3</desc>
+</wpt>
+<wpt lat="19.525333333" lon="-100.318166667">
+  <ele>2544.000000</ele>
+  <name>E04</name>
+  <cmt>Ext4</cmt>
+  <desc>Ext4</desc>
+</wpt>
+<wpt lat="19.384833333" lon="-100.444666667">
+  <ele>1730.000000</ele>
+  <name>E06</name>
+  <cmt>Ext6</cmt>
+  <desc>Ext6</desc>
+</wpt>
+<wpt lat="19.224833333" lon="-100.473500000">
+  <ele>917.000000</ele>
+  <name>E07</name>
+  <cmt>Ext7</cmt>
+  <desc>Ext7</desc>
+</wpt>
+<wpt lat="19.026333333" lon="-100.468000000">
+  <ele>749.000000</ele>
+  <name>E08</name>
+  <cmt>Ext8</cmt>
+  <desc>Ext8</desc>
+</wpt>
+<wpt lat="18.838000000" lon="-100.431666667">
+  <ele>1754.000000</ele>
+  <name>E09</name>
+  <cmt>Ext9</cmt>
+  <desc>Ext9</desc>
+</wpt>
+<wpt lat="18.720833333" lon="-100.273833333">
+  <ele>830.000000</ele>
+  <name>E10</name>
+  <cmt>Ext10</cmt>
+  <desc>Ext10</desc>
+</wpt>
+<wpt lat="18.704666667" lon="-100.070166667">
+  <ele>2239.000000</ele>
+  <name>E12</name>
+  <cmt>Ext12</cmt>
+  <desc>Ext12</desc>
+</wpt>
+<wpt lat="18.711166667" lon="-99.833000000">
+  <ele>2271.000000</ele>
+  <name>E13</name>
+  <cmt>Ext13</cmt>
+  <desc>Ext13</desc>
+</wpt>
+<wpt lat="18.771333333" lon="-99.613666667">
+  <ele>1606.000000</ele>
+  <name>E14</name>
+  <cmt>Ext14</cmt>
+  <desc>Ext14</desc>
+</wpt>
+<wpt lat="18.931833333" lon="-99.572333333">
+  <ele>2042.000000</ele>
+  <name>E15</name>
+  <cmt>Ext15</cmt>
+  <desc>Ext15</desc>
+</wpt>
+<wpt lat="19.161666667" lon="-100.135333333">
+  <ele>1915.000000</ele>
+  <name>R01</name>
+  <cmt>RA01</cmt>
+  <desc>RA01</desc>
+</wpt>
+<wpt lat="19.145166667" lon="-100.074833333">
+  <ele>2198.000000</ele>
+  <name>R02</name>
+  <cmt>RA02</cmt>
+  <desc>RA02</desc>
+</wpt>
+<wpt lat="19.139833333" lon="-100.064500000">
+  <ele>2172.000000</ele>
+  <name>R03</name>
+  <cmt>RA03</cmt>
+  <desc>RA03</desc>
+</wpt>
+<wpt lat="19.157333333" lon="-100.053000000">
+  <ele>2213.000000</ele>
+  <name>R04</name>
+  <cmt>RA04</cmt>
+  <desc>RA04</desc>
+</wpt>
+<wpt lat="19.337166667" lon="-99.566000000">
+  <ele>2583.000000</ele>
+  <name>R05</name>
+  <cmt>RA05</cmt>
+  <desc>RA05</desc>
+</wpt>
+<wpt lat="19.122166667" lon="-99.592500000">
+  <ele>2620.000000</ele>
+  <name>R06</name>
+  <cmt>RA06</cmt>
+  <desc>RA06</desc>
+</wpt>
+</gpx>
