@@ -3,7 +3,11 @@
 //   node scripts/generate-waypoints.mjs [--from <file.gpx>] [--date YYYY-MM-DD] [--out <dir>]
 //
 // Input:   resources/downloads/waypoints/waypoints.gpx (or --from). It is the only file edited by hand (Viking,
-//          a text editor…) and it is never published. Per waypoint: name = short code, cmt/desc = long name, ele, lat, lon.
+//          a text editor…) and it is never published. Per waypoint: name = short code, cmt = short text (what an
+//          instrument shows), desc = long description (for people), ele, lat, lon.
+//          Texts go out like this: formats with a single text field (CompeGPS, GEO, UTM) get the short text (cmt, or desc
+//          when there is no cmt); the GPX keeps both; the KML gets the long text; the CUP has Name = short text,
+//          Description = long description. See resources/downloads/waypoints/README.md.
 // Output:  waypoints_<date>.<ext> in the same folder, replacing the previous dated set:
 //            GPSBabel (the installed `gpsbabel`)  → gpx, GoogleEarth.kml, cup
 //            this script (formats GPSBabel cannot write: it dropped CompeGPS in 2021 and never had GpsDump GEO / UTM)
@@ -14,7 +18,8 @@
 // The script-written formats reproduce, byte for byte, the files previously published.
 
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
@@ -27,6 +32,7 @@ const DATED_FILE = /^waypoints_(\d{4}-\d{2}-\d{2})\.(.+)$/;
 // ---------------------------------------------------------------------------------------------------------------------
 // Reading the GPX
 
+const xmlEncode = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const xmlDecode = (text) =>
 	text
 		.replace(/&lt;/g, '<')
@@ -50,15 +56,19 @@ function parseGpx(xml) {
 		if (!name || !Number.isFinite(lat) || !Number.isFinite(lon) || !Number.isFinite(ele)) {
 			throw new Error(`Invalid waypoint in the GPX (needs name, lat, lon, ele): ${body.trim().slice(0, 120)}`);
 		}
-		const comment = tag('desc') ?? tag('cmt') ?? name;
+		// The short text: what the single-text-field formats carry.
+		const comment = tag('cmt') ?? tag('desc') ?? name;
 		// The device formats are comma/quote-delimited Latin-1 text: reject what would corrupt them.
 		if (/[,"\r\n]/.test(name) || /["\r\n]/.test(comment)) {
-			throw new Error(`Waypoint "${name}": names cannot contain commas, quotes or line breaks (long names cannot contain quotes).`);
+			throw new Error(`Waypoint "${name}": names cannot contain commas, quotes or line breaks (the short text cannot contain quotes).`);
 		}
 		if (/[^\u0000-\u00FF]/.test(name + comment)) {
 			throw new Error(`Waypoint "${name}": only Latin-1 characters are supported (no emoji or non-Western letters).`);
 		}
-		waypoints.push({ name, comment, lat, lon, ele });
+		// The long description: only the GPX and the CUP carry it; a line break would break the CUP row.
+		const long = tag('desc') ?? comment;
+		if (/[\r\n]/.test(long)) throw new Error(`Waypoint "${name}": the long description cannot contain line breaks.`);
+		waypoints.push({ name, comment, long, lat, lon, ele });
 	}
 	if (waypoints.length === 0) throw new Error('The GPX has no waypoints.');
 	const names = waypoints.map((w) => w.name);
@@ -163,12 +173,35 @@ function scriptFormats(waypoints) {
 	};
 }
 
-/** Formats written by GPSBabel, as `-o` arguments: extension → output format. */
+/**
+ * Formats written by GPSBabel: extension → `-o` argument and which GPX it converts from:
+ *   source: the real file (the GPX keeps both texts as they are);
+ *   short:  desc = cmt = the short text (single-text-field formats: GPSBabel writes one of the two into that field);
+ *   long:   desc = cmt = the long description (KML: it is shown to the user, so give it the fuller text);
+ *   cup:    cmt = the short text, desc = the long description (CUP has Name and Description columns); commas
+ *           (the CUP separator, which GPSBabel would drop) become semicolons and quotes become apostrophes.
+ */
 const GPSBABEL_FORMATS = {
-	gpx: 'gpx',
-	'GoogleEarth.kml': 'kml',
-	cup: `xcsv,style=${CUP_STYLE}`,
+	gpx: { format: 'gpx', input: 'source' },
+	'GoogleEarth.kml': { format: 'kml', input: 'long' },
+	cup: { format: `xcsv,style=${CUP_STYLE}`, input: 'cup' },
 };
+
+/** A minimal GPX for GPSBabel in which cmt is the short text and desc is the short or the long one. */
+function normalizedGpx(waypoints, { cmt = (w) => w.comment, desc = (w) => w.comment } = {}) {
+	const wpts = waypoints
+		.map(
+			(w) => `<wpt lat="${w.lat}" lon="${w.lon}">
+  <ele>${w.ele}</ele>
+  <name>${xmlEncode(w.name)}</name>
+  <cmt>${xmlEncode(cmt(w))}</cmt>
+  <desc>${xmlEncode(desc(w))}</desc>
+</wpt>
+`,
+		)
+		.join('');
+	return `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.0" creator="Club Penon" xmlns="http://www.topografix.com/GPX/1/0">\n${wpts}</gpx>\n`;
+}
 
 function runGpsbabel(source, outputFormat, target) {
 	const result = spawnSync('gpsbabel', ['-i', 'gpx', '-f', source, '-o', outputFormat, '-F', target], { encoding: 'utf8' });
@@ -205,8 +238,18 @@ const fresh = new Set([...scriptFiles.map(([name]) => name), ...gpsbabelFiles]);
 
 const outDir = values.out ? resolve(values.out) : WAYPOINTS_DIR;
 mkdirSync(outDir, { recursive: true });
-for (const [extension, outputFormat] of Object.entries(GPSBABEL_FORMATS)) {
-	runGpsbabel(source, outputFormat, join(outDir, `waypoints_${date}.${extension}`));
+const tempDir = mkdtempSync(join(tmpdir(), 'waypoints-'));
+try {
+	const inputs = { source, short: join(tempDir, 'short.gpx'), long: join(tempDir, 'long.gpx'), cup: join(tempDir, 'cup.gpx') };
+	const forCup = (text) => text.replace(/,/g, ';').replace(/"/g, "'");
+	writeFileSync(inputs.short, normalizedGpx(waypoints));
+	writeFileSync(inputs.long, normalizedGpx(waypoints, { cmt: (w) => w.long, desc: (w) => w.long }));
+	writeFileSync(inputs.cup, normalizedGpx(waypoints, { cmt: (w) => forCup(w.comment), desc: (w) => forCup(w.long) }));
+	for (const [extension, { format, input }] of Object.entries(GPSBABEL_FORMATS)) {
+		runGpsbabel(inputs[input], format, join(outDir, `waypoints_${date}.${extension}`));
+	}
+} finally {
+	rmSync(tempDir, { recursive: true, force: true });
 }
 for (const [name, content] of scriptFiles) writeFileSync(join(outDir, name), content);
 console.log(`[waypoints] ${waypoints.length} waypoints → ${fresh.size} files in ${outDir.startsWith(ROOT) ? outDir.slice(ROOT.length + 1) : outDir}`);

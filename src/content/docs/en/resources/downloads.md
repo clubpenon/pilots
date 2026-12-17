@@ -31,12 +31,12 @@ Airspace file for your flight instrument (OpenAir format). It contains both the 
 
 Waypoints for your flight instrument, in several formats.
 
-- [CUP](/resources/downloads/waypoints/waypoints_2026-12-13.cup)
-- [GPX](/resources/downloads/waypoints/waypoints_2026-12-13.gpx)
-- [KML (Google Earth)](/resources/downloads/waypoints/waypoints_2026-12-13.GoogleEarth.kml)
-- [UTM](/resources/downloads/waypoints/waypoints_2026-12-13.utm)
-- [WPT](/resources/downloads/waypoints/waypoints_2026-12-13.wpt)
-- [WPT (CompeGPS)](/resources/downloads/waypoints/waypoints_2026-12-13.CompeGPS.wpt)
-- [WPT (FS)](/resources/downloads/waypoints/waypoints_2026-12-13.FS.wpt)
+- [CUP](/resources/downloads/waypoints/waypoints_2026-12-17.cup)
+- [GPX](/resources/downloads/waypoints/waypoints_2026-12-17.gpx)
+- [KML (Google Earth)](/resources/downloads/waypoints/waypoints_2026-12-17.GoogleEarth.kml)
+- [UTM](/resources/downloads/waypoints/waypoints_2026-12-17.utm)
+- [WPT](/resources/downloads/waypoints/waypoints_2026-12-17.wpt)
+- [WPT (CompeGPS)](/resources/downloads/waypoints/waypoints_2026-12-17.CompeGPS.wpt)
+- [WPT (FS)](/resources/downloads/waypoints/waypoints_2026-12-17.FS.wpt)
 
-<small>*Current version: 2026-12-13*</small>
+<small>*Current version: 2026-12-17*</small>

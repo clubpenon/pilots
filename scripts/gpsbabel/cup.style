@@ -1,4 +1,8 @@
 #
+# MODIFIED for Club Penon (see scripts/gpsbabel/README.md): in the output, column 1 (Name, the *long name* per the
+# CUP spec) is DESCRIPTION instead of SHORTNAME, and the last column (Description) is NOTES instead of DESCRIPTION.
+# GPSBabel reads GPX <cmt> into DESCRIPTION and GPX <desc> into NOTES.
+#
 # (c) 2006, Robert Lipe, based on  sample files by Krzysztof Wojtas
 # Reference info: http://www.seeyou.ws/thankyou.php?fname=cup_format.pdf
 # Reference info: http://download.naviter.com/docs/cup_format.pdf
@@ -31,7 +35,7 @@ IFIELD CONSTANT,"", ""
 IFIELD CONSTANT,"", ""
 IFIELD DESCRIPTION,"", ""%s""
 
-OFIELD SHORTNAME,"", ""%s""
+OFIELD DESCRIPTION,"", ""%s""
 OFIELD SHORTNAME,"", "%s"
 OFIELD CONSTANT,"", ""
 OFIELD LAT_DDMMDIR, "", "%08.3f%c"
@@ -41,6 +45,6 @@ OFIELD CONSTANT,"", "1"
 OFIELD CONSTANT,"", ""
 OFIELD CONSTANT,"", ""
 OFIELD CONSTANT,"", ""
-OFIELD DESCRIPTION,"", ""%s""
+OFIELD NOTES,"", ""%s""
 
 
