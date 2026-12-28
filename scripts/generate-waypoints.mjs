@@ -59,15 +59,21 @@ function parseGpx(xml) {
 		// The short text: what the single-text-field formats carry.
 		const comment = tag('cmt') ?? tag('desc') ?? name;
 		// The device formats are comma/quote-delimited Latin-1 text: reject what would corrupt them.
-		if (/[,"\r\n]/.test(name) || /["\r\n]/.test(comment)) {
-			throw new Error(`Waypoint "${name}": names cannot contain commas, quotes or line breaks (the short text cannot contain quotes).`);
+		if (/[,"\r\n]/.test(name)) {
+			throw new Error(`Waypoint "${name}": names cannot contain commas, double quotes or line breaks.`);
+		}
+		if (/[,"\r\n]/.test(comment)) {
+			throw new Error(`Waypoint "${name}": the short text (cmt) cannot contain commas, double quotes or line breaks: ${comment}`);
 		}
 		if (/[^\u0000-\u00FF]/.test(name + comment)) {
 			throw new Error(`Waypoint "${name}": only Latin-1 characters are supported (no emoji or non-Western letters).`);
 		}
-		// The long description: only the GPX and the CUP carry it; a line break would break the CUP row.
+		// The long description (GPX, KML, CUP). Same rule: the CUP is comma-separated and GPSBabel would silently drop
+		// commas and double quotes there, so refuse them everywhere rather than let the formats diverge.
 		const long = tag('desc') ?? comment;
-		if (/[\r\n]/.test(long)) throw new Error(`Waypoint "${name}": the long description cannot contain line breaks.`);
+		if (/[,"\r\n]/.test(long)) {
+			throw new Error(`Waypoint "${name}": the long description (desc) cannot contain commas, double quotes or line breaks: ${long}`);
+		}
 		waypoints.push({ name, comment, long, lat, lon, ele });
 	}
 	if (waypoints.length === 0) throw new Error('The GPX has no waypoints.');
@@ -178,8 +184,7 @@ function scriptFormats(waypoints) {
  *   source: the real file (the GPX keeps both texts as they are);
  *   short:  desc = cmt = the short text (single-text-field formats: GPSBabel writes one of the two into that field);
  *   long:   desc = cmt = the long description (KML: it is shown to the user, so give it the fuller text);
- *   cup:    cmt = the short text, desc = the long description (CUP has Name and Description columns); commas
- *           (the CUP separator, which GPSBabel would drop) become semicolons and quotes become apostrophes.
+ *   cup:    cmt = the short text, desc = the long description (the CUP has Name and Description columns).
  */
 const GPSBABEL_FORMATS = {
 	gpx: { format: 'gpx', input: 'source' },
@@ -241,10 +246,9 @@ mkdirSync(outDir, { recursive: true });
 const tempDir = mkdtempSync(join(tmpdir(), 'waypoints-'));
 try {
 	const inputs = { source, short: join(tempDir, 'short.gpx'), long: join(tempDir, 'long.gpx'), cup: join(tempDir, 'cup.gpx') };
-	const forCup = (text) => text.replace(/,/g, ';').replace(/"/g, "'");
 	writeFileSync(inputs.short, normalizedGpx(waypoints));
 	writeFileSync(inputs.long, normalizedGpx(waypoints, { cmt: (w) => w.long, desc: (w) => w.long }));
-	writeFileSync(inputs.cup, normalizedGpx(waypoints, { cmt: (w) => forCup(w.comment), desc: (w) => forCup(w.long) }));
+	writeFileSync(inputs.cup, normalizedGpx(waypoints, { cmt: (w) => w.comment, desc: (w) => w.long }));
 	for (const [extension, { format, input }] of Object.entries(GPSBABEL_FORMATS)) {
 		runGpsbabel(inputs[input], format, join(outDir, `waypoints_${date}.${extension}`));
 	}
