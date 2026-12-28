@@ -5,11 +5,11 @@ sidebar:
   order: 3
 ---
 
-Equipos de rescate que operan en la zona.
+Estos son equipos de rescate independientes que operan bajo sus propios términos y no están afiliados al Club Peñón. El Club solo comparte su información de contacto y de precios, para que los pilotos conozcan el costo de un rescate y a quién llamar en caso de emergencia.
 
 ## Lanza Tips
 
-Operando desde hace más de 20 años. Es nuestra primera opción recomendada, gracias a su alta disponibilidad y su corto tiempo de respuesta. Con frecuencia se encuentran en el despegue, listos para atender emergencias.
+Operando desde hace más de 20 años. Es el principal equipo de rescate que opera en la zona y al que es más probable que se despache en caso de emergencia. Con frecuencia se encuentran en el despegue, listos para atender.
 
 - Teléfono: [+52 722 357 4122](tel:+527223574122)
 
@@ -24,6 +24,8 @@ Tarifas (en MXN), según las proporcionó Lanza Tips:
 | Rescate en el resto de la zona de vuelo (Río Grande, Salitre Viejo) | $15,000 |
 | Rescate en la cima del Peñón o en sus paredes | $30,000 la jornada |
 
-El resto de la zona de vuelo se atiende con camioneta rápida, con servicio de inmovilización y traslado a terapia intensiva.
+Su camioneta está equipada para trasladar a un piloto lesionado en camilla.
 
 Se requiere un depósito del 50% para activar el servicio de auxilio y salvamento.
+
+Si se solicita al equipo para una emergencia y, al llegar al lugar, resulta que no la hay, cobran el 50% del costo del rescate normal.
