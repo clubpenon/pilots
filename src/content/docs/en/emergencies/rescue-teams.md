@@ -7,6 +7,8 @@ sidebar:
 
 These are independent rescue teams that operate on their own terms and are not affiliated with Club Peñón. The Club only shares their contact and pricing information, so that pilots know what a rescue costs and whom to call in an emergency.
 
+If you call a rescue team on behalf of another pilot, state clearly whether you are guaranteeing payment and will pay for the rescue if the pilot doesn't, or whether you expect the rescuers to settle payment directly with the pilot. Either way, the team may require a deposit before going.
+
 ## Lanza Tips
 
 Operating for over 20 years. The main rescue team operating in the area, and the one most likely to be dispatched in an emergency. They can often be found on launch, ready to respond.
